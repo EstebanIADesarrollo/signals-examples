@@ -1,0 +1,11 @@
+*{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    margin: 0;
+    border: solid 1px black;
+    border-radius: 8px;
+    background-color: lightcoral;
+}
